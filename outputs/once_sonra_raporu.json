@@ -1,0 +1,15 @@
+{
+  "once": {
+    "satir_sayisi": 1309,
+    "sutun_sayisi": 7,
+    "eksik_hucre_sayisi": 266,
+    "eksik_deger_orani_yuzde": 2.9
+  },
+  "sonra": {
+    "satir_sayisi": 1047,
+    "sutun_sayisi": 10,
+    "eksik_hucre_sayisi": 0,
+    "eksik_deger_orani_yuzde": 0.0
+  },
+  "not": "Satır sayısındaki fark satır silinmesinden değil, %80 eğitim / %20 yeni veri (train_test_split) ayrımından kaynaklanır."
+}
